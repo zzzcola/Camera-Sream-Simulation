@@ -4,8 +4,15 @@ a.out
 *.obj
 *.exe
 build/
+camera_simulator
+
+# 测试素材：体积太大，不放进版本库
+*.yuv
+Y
+U
+V
 
 # 编辑器/系统
 .vscode/
 .idea/
-.DS_Storecamera_simulator
+.DS_Store
